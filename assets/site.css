@@ -29,7 +29,7 @@ p{margin:0}
 .site-header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--navy)}
-.logo svg{width:52px;height:57px;flex-shrink:0}
+.logo svg{width:52px;height:51px;flex-shrink:0}
 .logo b{font-family:var(--display);font-weight:900;font-size:20px;letter-spacing:1px;white-space:nowrap;color:var(--navy)}
 .logo b span{font-weight:900;color:#1FA54A}
 .logo.light b{color:var(--white);font-weight:800}
@@ -51,7 +51,7 @@ p{margin:0}
   .menu-panel a:hover{background:var(--soft)}
   .menu-panel .btn{margin-top:6px;color:var(--white)}
 }
-@media (max-width:420px){.logo b{font-size:16px;letter-spacing:.5px}.logo svg{width:40px;height:44px}}
+@media (max-width:420px){.logo b{font-size:16px;letter-spacing:.5px}.logo svg{width:40px;height:39px}}
 
 /* Buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 22px;border-radius:var(--radius);border:1.5px solid var(--blue);background:var(--blue);color:var(--white);font:600 15px var(--sans);text-decoration:none;cursor:pointer;white-space:nowrap}
